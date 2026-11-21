@@ -1,0 +1,128 @@
+{
+  "habits": [
+    {
+      "id": "milk",
+      "name": "Milk collection"
+    },
+    {
+      "id": "mwqumnenv4f",
+      "name": "Nzungu"
+    }
+  ],
+  "entries": [
+    {
+      "id": "mwquvfc7sbn",
+      "habit": "milk",
+      "date": "2026-11-04",
+      "time": "22:23"
+    },
+    {
+      "id": "mwquw3f2kan",
+      "habit": "milk",
+      "date": "2026-11-05",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquw6r7xfo",
+      "habit": "milk",
+      "date": "2026-11-06",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquwb96bqa",
+      "habit": "milk",
+      "date": "2026-11-07",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquwlsyeow",
+      "habit": "milk",
+      "date": "2026-11-09",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquwnyni8h",
+      "habit": "milk",
+      "date": "2026-11-10",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquwrrkjrg",
+      "habit": "milk",
+      "date": "2026-11-11",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquww1jd6d",
+      "habit": "milk",
+      "date": "2026-11-12",
+      "time": "22:24"
+    },
+    {
+      "id": "mwquxt05trg",
+      "habit": "milk",
+      "date": "2026-11-20",
+      "time": "22:25"
+    },
+    {
+      "id": "mwquyi4j91i",
+      "habit": "milk",
+      "date": "2026-11-21",
+      "time": "22:26"
+    },
+    {
+      "id": "mwquz4g4xtz",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-04",
+      "time": "22:26"
+    },
+    {
+      "id": "mwquz99tmvk",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-05",
+      "time": "22:26"
+    },
+    {
+      "id": "mwquzbr6m6c",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-06",
+      "time": "22:26"
+    },
+    {
+      "id": "mwqv08enrah",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-12",
+      "time": "22:27"
+    },
+    {
+      "id": "mwqv0dh024h",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-13",
+      "time": "22:27"
+    },
+    {
+      "id": "mwqv0h9eudo",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-20",
+      "time": "22:27"
+    },
+    {
+      "id": "mwqv0ni1ypu",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-19",
+      "time": "22:27"
+    },
+    {
+      "id": "mwqv0u3p7x9",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-10",
+      "time": "22:27"
+    },
+    {
+      "id": "mwqv0vyip9n",
+      "habit": "mwqumnenv4f",
+      "date": "2026-11-11",
+      "time": "22:27"
+    }
+  ]
+}

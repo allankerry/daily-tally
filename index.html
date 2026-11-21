@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DailyTally</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>DailyTally</h1>
+  <div id="picker" class="picker"></div>
+  <form id="habitForm" class="inline" autocomplete="off">
+    <input id="habitName" placeholder="New habit" maxlength="30" required>
+    <button class="ghost">Add</button>
+    <button type="button" id="delHabit" class="ghost danger" title="Remove current habit">Remove</button>
+  </form>
+  <div class="actions">
+    <span id="bk" class="bk"></span>
+    <button id="exportBtn" class="ghost">Export</button>
+    <button id="importBtn" class="ghost">Import</button>
+    <input type="file" id="importFile" accept="application/json" hidden>
+    <button id="themeBtn" class="ghost" aria-label="Toggle theme">◐</button>
+  </div>
+</header>
+
+<main>
+  <div class="left">
+    <section class="card today">
+      <div>
+        <div class="label">Today · <span id="todayLabel"></span></div>
+        <div class="count"><span id="todayCount">0</span><small id="todayHabit"></small></div>
+      </div>
+      <div class="btns">
+        <button id="plus" class="primary">+1</button>
+        <button id="undo" class="ghost">Undo</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="two">
+        <label>From<input type="date" id="from"></label>
+        <label>To<input type="date" id="to"></label>
+      </div>
+      <div id="stats" class="stats"></div>
+    </section>
+  </div>
+
+  <section class="card calcard">
+    <div class="row">
+      <button id="prev" class="ghost sm">‹</button>
+      <h2 id="monthLabel"></h2>
+      <button id="next" class="ghost sm">›</button>
+    </div>
+    <div class="cal-head"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+    <div id="cal" class="cal"></div>
+    <div class="dayPanel">
+      <strong id="dayTitle">Pick a day</strong>
+      <label class="tick"><input type="checkbox" id="dayTick"><span>Done</span></label>
+      <div class="step">
+        <button id="dayMinus" class="ghost sm">−</button>
+        <b id="dayCount">0</b>
+        <button id="dayPlus" class="ghost sm">+</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
